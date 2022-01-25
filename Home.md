@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the mantiumclient-py wiki🥳!
 
 ## What is Mantium
