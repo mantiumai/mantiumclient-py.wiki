@@ -7,7 +7,7 @@ Mantium is a cloud platform for building with large language models and managing
 Mantium Client Library for Python is designed to help Python developers build custom applications with the Mantium APIs. It offers simple and flexible access to the Mantium APIs. 
 
 ## Getting Started
-This wiki contains information on how to use Mantium's client library, sample codes, and example projects. If this is your first time here, consider reading [how to get started with the Mantium App](https://developer.mantiumai.com/docs/getting-started). Here are some tutorials that can help you get started quickly with the Mantium App before diving into how the Client library works. 
+This wiki contains information on how to use Mantium's client library, sample codes, and example projects. If this is your first time here, consider reading [how to get started with the Mantium App](https://developer.mantiumai.com/docs/getting-started). However, here are some tutorials that can help you get started quickly with the Mantium App before diving into how the Client library works. 
 
 ### Create your First App on Mantium
 * [Create your First Prompt with OpenAI (Completion)](https://developer.mantiumai.com/docs/create-and-share-your-first-mantium-ai-app)
