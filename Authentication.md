@@ -1,0 +1,1 @@
+After a successful installation of the library, you need to perform authentication to get access to the Mantium App
