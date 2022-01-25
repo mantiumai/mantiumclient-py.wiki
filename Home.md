@@ -9,6 +9,13 @@ Mantium Client Library for Python is designed to help Python developers build cu
 ## Getting Started
 This wiki contains information on how to use Mantium's client library, sample codes, and example projects. If this is your first time here, consider reading [how to get started with the Mantium App](https://developer.mantiumai.com/docs/getting-started). However, here are some tutorials that can help you get started quickly with the Mantium App before diving into how the Client library works. 
 
+### Installation
+To install the Python Library use the following command. 
+
+```bash
+pip install mantiumapi
+```
+
 ### Create your First App on Mantium
 * [Create your First Prompt with OpenAI (Completion)](https://developer.mantiumai.com/docs/create-and-share-your-first-mantium-ai-app)
 * [Create your First Prompt with Co:here (Compose-Generate)](https://developer.mantiumai.com/docs/create-and-share-your-first-mantium-ai-app-using-cohere)
