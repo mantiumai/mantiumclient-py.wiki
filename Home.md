@@ -16,7 +16,7 @@ To install the Python Library use the following command.
 pip install mantiumapi
 ```
 
-### Create your First App on Mantium
+### Create your First App
 * [Create your First Prompt with OpenAI (Completion)](https://developer.mantiumai.com/docs/create-and-share-your-first-mantium-ai-app)
 * [Create your First Prompt with Co:here (Compose-Generate)](https://developer.mantiumai.com/docs/create-and-share-your-first-mantium-ai-app-using-cohere)
 * [Create your First Prompt with AI21 (Complete)](https://developer.mantiumai.com/docs/create-your-first-prompt-with-ai21-complete)
