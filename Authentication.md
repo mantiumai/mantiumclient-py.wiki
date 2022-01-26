@@ -1,7 +1,30 @@
 After a successful installation of the library, you will need to perform authentication to get access to the Mantium App. 
 
 ## Create a User
-On the Mantium Platform, make an account by visiting app.mantiumai.com and select Register. Enter your email address and create a password. After you've verified the email, you'll be able to sign in to the Mantium application. You'll also need your username and password to obtain a token for API use. This token will expire after **10 hours** and must be refreshed to continue to use the API.
+If you do not already have an account, [register on the Mantium platform](https://app.mantiumai.com/). Enter your email address and create a password. After you've verified the email, you'll be able to sign in to the Mantium application. You'll also need your username and password to obtain a token for API use. This token will expire after **10 hours** and must be refreshed to continue to use the API.
+
+## Authentication Credentials
+Set authentication credentials in your environment. Setting MANTIUM_USER and MANTIUM_PASSWORD will allow the client to obtain the authentication token, which will re-authenticate when the token expires.
+
+It's also possible to directly set the token through the MANTIUM_TOKEN environment variable. Documentation for authenticating can be found [here](https://developer.mantiumai.com/reference#access_token_login_v1_auth_login_access_token_post)
+
++ Linux/MacOS
+```bash
+export MANTIUM_USER='<username>'
+export MANTIUM_PASSWORD='<password>'
+```
++ Windows
+```Batchfile
+set MANTIUM_USER="<username>"
+set MANTIUM_PASSWORD="<password>"
+```
++ Windows Powershell
+```Powershell
+$env:MANTIUM_USER="<username>"
+$env:MANTIUM_PASSWORD="<password>"
+```
+
+
 
 
 
