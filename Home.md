@@ -29,7 +29,7 @@ For experimentation purposes, you might choose to work from a Jupityer notebook.
 
 ### Try it out by opening in Google Colab
 
-https://gist.github.com/bleso-a/60c62d8a2b759fbc525b4c99e954125b
+<script src="https://gist.github.com/bleso-a/60c62d8a2b759fbc525b4c99e954125b.js"></script>
 
 
 ### Create your First App
