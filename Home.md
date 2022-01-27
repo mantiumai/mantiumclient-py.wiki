@@ -27,9 +27,9 @@ For experimentation purposes, you might choose to work from a Jupityer notebook.
 !pip3 install mantiumapi
 ```
 
-### Try it out by opening in Google Colab
+### Try it out [here](https://colab.research.google.com/drive/1x-ZFvI5V47mGkmWAkQ2ET5egwyPQG1lm#scrollTo=D2Ar82aaRg7t)
 
-<script src="https://gist.github.com/bleso-a/60c62d8a2b759fbc525b4c99e954125b.js"></script>
+
 
 
 ### Create your First App
