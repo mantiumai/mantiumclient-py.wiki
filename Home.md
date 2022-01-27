@@ -27,7 +27,7 @@ For experimentation purposes, you might choose to work from a Jupityer notebook.
 !pip3 install mantiumapi
 ```
 
-#### Try it out [here](https://colab.research.google.com/drive/1x-ZFvI5V47mGkmWAkQ2ET5egwyPQG1lm?usp=sharing)
+#### Try it out in a Notebook [here](https://colab.research.google.com/drive/1x-ZFvI5V47mGkmWAkQ2ET5egwyPQG1lm?usp=sharing)
 
 
 
