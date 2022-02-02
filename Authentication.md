@@ -24,9 +24,38 @@ $env:MANTIUM_USER="<username>"
 $env:MANTIUM_PASSWORD="<password>"
 ```
 
+### Using Environment Variables
 
+You can use environment variables to perform authentication. This is the recommended method to authenticate Mantium's client in your app. 
 
+#### Step 1
 
++ Create a `.env` file
+In your working directory, create a `.env` file. In this file save your login credentials as shown below.
+
+```bash
+MANTIUM_USER='<username>'
+MANTIUM_PASSWORD='<password>'
+```
+
+#### Step 2
+Use the following lines of code in your script file `.py` to perform authentication.
+
+```py
+from mantiumapi import prompt
+from mantiumapi import client
+
+from dotenv import load_dotenv
+
+# load Mantium credentials
+load_dotenv()
+mantium_user = os.getenv("MANTIUM_USER")
+mantium_password = os.getenv("MANTIUM_PASSWORD")
+
+# Mantium Token
+mantium_token = client.BearerAuth().get_token()
+
+```
 
 
 
