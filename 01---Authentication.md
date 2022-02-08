@@ -56,6 +56,6 @@ mantium_password = os.getenv("MANTIUM_PASSWORD")
 mantium_token = client.BearerAuth().get_token()
 
 ```
-The same process works for `Jupyter Notebook`, provided that you can set your environment variables in an `.env` file in your working directory e.g Jupyter Notebook in VSCode. 
+The same process works for `Jupyter Notebook`, provided that you can set your environment variables in an `.env` file in your working directory e.g Jupyter Notebook in VSCode. Note that if you are using VScode Jupyter Notebook, you are to select the Virtual Environment as your kernel. You can change Kernel with the `Change Kernel` button on the top right corner. 
 
 
